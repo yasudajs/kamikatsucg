@@ -12,7 +12,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/app-icon.svg'],
       manifest: {
-        name: 'クリーン・ガーディアンズ上勝（仮）',
+        name: 'クリーン・ガーディアンズ上勝',
         short_name: '上勝ガーディアンズ',
         description: '徳島県上勝町の44分別と日常の資源循環を育成・探索・地域防衛ゲームへ拡張するPWAアプリ',
         theme_color: '#1b4332',
